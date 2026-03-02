@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Pathshala - Backend Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="photos/image copy 9.png" alt="Programming Pathshala Logo">
+        </div>
+        <div class="nav-links">
+            <a href="#">Explore Courses <span class="arrow" style="font-size: 0.8em;">&#9662;</span></a>
+            <!-- Unicode arrow -->
+            <a href="#">Success Stories</a>
+            <a href="#">Hire From Us</a>
+            <a href="#">Campus Program</a>
+            <a href="#">Blogs</a>
+            <a href="#">Events</a>
+        </div>
+        <div class="nav-buttons">
+            <button class="btn-login">Log In</button>
+            <button class="btn-trial">Start Free Trial</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>Learn Backend Engineering<br>in JAVA Spring Framework</h1>
+                <p class="hero-sub">Be a top JAVA Backend Developer. Master developing stable & scalable backends using
+                    Spring Boot, Hibernate, JPA, etc</p>
+
+                <ul class="features-list">
+                    <li><span class="bolt">⚡</span> 100+ hours of live interactive classes</li>
+                    <li><span class="bolt">⚡</span> Industry-level projects for your Resume</li>
+                    <li><span class="bolt">⚡</span> Crack backend coding interview roles for JAVA Developer</li>
+                    <li><span class="bolt">⚡</span> Real-time doubt resolution</li>
+                </ul>
+
+                <div class="students-registered">
+                    <!-- Assuming image copy 8 contains the student avatars strip -->
+                    <img src="photos/image copy 8.png" alt="Students registered" class="students-img">
+                </div>
+
+                <div class="hero-cta">
+                    <button class="btn-register">Register Now</button>
+                    <button class="btn-curriculum">Download curriculum</button>
+                </div>
+                <p class="recommended">Recommended for Working Professionals and Early Graduates</p>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <!-- Instructor Image -->
+                    <img src="photos/image.png" alt="Instructor" class="instructor-main">
+
+                    <!-- Floating Badges -->
+                    <div class="badge badge-left">
+                        Hands-on Industry-Level Java Projects
+                    </div>
+                    <div class="badge badge-right">
+                        Taught by experienced IIT Graduate from Amazon
+                    </div>
+                </div>
+                <!-- Company Logos Card (Outside wrapper to position freely or absolute relative to hero-image) -->
+                <div style="position: absolute; bottom: -60px; right: 0; z-index: 10;">
+                    <img src="photos/image copy 10.png" alt="Companies using Java Spring Framework"
+                        class="companies-card-img"
+                        style="width: 450px; border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.05);">
+                </div>
+
+                <!-- WhatsApp Button -->
+                <div class="whatsapp-float">
+                    <button>Talk to us</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <!-- Instructor Section -->
+    <section class="instructor">
+        <div class="container">
+            <h2 class="section-title">Meet your Instructor</h2>
+            <div class="instructor-content">
+                <div class="instructor-card-wrapper">
+                    <!-- Assuming image copy 7 is the card -->
+                    <img src="photos/image copy 7.png" alt="Vivekanand Vivek Profile" class="instructor-card-img">
+                </div>
+                <div class="instructor-bio">
+                    <p>Vivek has taught <strong>10,000+ students</strong> through on campus workshops and online courses
+                        on Interview Preparation. He has worked at <strong>Amazon with its High Scale Systems for three
+                            years</strong> after graduating from IIT. He is loved by his students for his lucid in-depth
+                        explanations and ability to make people think through problems.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Event -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">About the Event</h2>
+            <p class="about-text">
+                As the hiring trends are changing, folks with in-depth knowledge of Backend Tech Stacks like Java
+                SpringBoot are valued so much more. As a lot of companies work with Java Frameworks like SpringBoot and
+                Hibernate with microservices architecture - it has become increasingly important to structurally study
+                and implement these technologies while learning them. In this course, you will build multiple projects
+                along with a capstone project, along with the instructors and mentors. All the live classes will ensure
+                that you are able to interact with your teacher and write the code all along.
+            </p>
+            <div class="event-details-box">
+                Weekend LIVE Classes Starting on 18th November for 3 Months
+            </div>
+            <div class="text-center">
+                <button class="btn-register-large">Register Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery">
+        <div class="gallery-grid">
+            <img src="photos/image copy.png" alt="Laptop Online" class="gallery-img">
+            <img src="photos/image copy 2.png" alt="Laptop Notebook" class="gallery-img">
+            <img src="photos/image copy 3.png" alt="Video Call" class="gallery-img">
+        </div>
+    </section>
+
+    <!-- Explore Events -->
+    <section class="explore">
+        <div class="container">
+            <h2 class="section-title">Explore Other Events</h2>
+            <div class="events-grid">
+                <!-- Card 1 -->
+                <div class="event-card">
+                    <img src="photos/image copy 4.png" alt="Payment Service Workshop" class="card-img">
+                    <div class="card-body">
+                        <h3>Live Project Building: Payment Service using Spring Boot & Database Transactions</h3>
+                        <p class="date">Starts On: Saturday, 4 Nov 2023, 7:00 PM IST</p>
+                        <div class="card-footer">
+                            <button class="btn-register-small">Register now</button>
+                            <span class="registered-count">👤 23k+ people already registered</span>
+                        </div>
+                        <p class="rec-small">Recommended for Students & Working Professionals</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="event-card">
+                    <img src="photos/image copy 5.png" alt="Backend Engineering Course" class="card-img">
+                    <div class="card-body">
+                        <h3>Learn Backend Engineering in JAVA Spring Framework</h3>
+                        <p class="date">Starts On: Saturday, 18 Nov 2023, 8:00 PM IST</p>
+                        <div class="card-footer">
+                            <button class="btn-register-small">Register now</button>
+                            <span class="registered-count">👤 90+ people already registered</span>
+                        </div>
+                        <p class="rec-small">Recommended for Working Professionals</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>COURSES</h4>
+                    <ul>
+                        <li><a href="#">Renaissance for Top Tech Companies</a></li>
+                        <li><a href="#">Low Level Design and Concurrency</a></li>
+                        <li><a href="#">Crash Course in Data Structures & Algorithms</a></li>
+                        <li><a href="#">Backend Development with Java Spring Boot</a></li>
+                        <li><a href="#">Begin With Programming in C++</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>&nbsp;</h4> <!-- Spacer -->
+                    <ul>
+                        <li><a href="#">Become a Python Expert</a></li>
+                        <li><a href="#">System Design for professionals</a></li>
+                        <li><a href="#">Java Data Explorer</a></li>
+                        <li><a href="#">Full Stack Development in MERN</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Success Stories</a></li>
+                        <li><a href="#">Blogs</a></li>
+                        <li><a href="#">Events</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <!-- 4th Column Content from Screenshot -->
+                    <h4>Get Scholarship</h4>
+                    <ul>
+                        <li><a href="#">Work with us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Join Our Community</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">All rights reserved with @Programming Pathshala</p>
+                <div class="social-icons">
+                    <!-- Using image copy 6 which contains the social strip -->
+                    <img src="photos/image copy 6.png" alt="Social Links">
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
